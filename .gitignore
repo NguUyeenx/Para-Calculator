@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.log
+data/*.tmp
+artifacts/
+dist/
+data/
+preview_screens/
+.superpowers/brainstorm/
+.worktrees/
+*.pid
+*.env
+.superpowers/

@@ -1,0 +1,16 @@
+{
+  "source": "ShooterGame/Content/UI/InGame/Minimap/Maps/Juliett/TX_Map_Juliett_FogOfWar.uexp",
+  "source_sha256": "18b05968985789fd842f20cfecd3f1e27fd1ae4de9e3b61459310bd0d2cc8ee5",
+  "png_sha256": "2f4269b701af8d1e6577dab522afa4fb684fba1046c744bd9f6107a0d5fba47d",
+  "pixel_format": "BC7",
+  "size": [
+    1024,
+    1024
+  ],
+  "world_origin": [
+    200,
+    0
+  ],
+  "world_ortho_width": 12800,
+  "scope": "Source minimap texture; not physical collision geometry"
+}
